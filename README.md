@@ -6,7 +6,9 @@
 
   I'm a CSE student at IIT Guwahati who likes building useful, dependable things and understanding how they work underneath.
 
-  I started with Android mods and electrical engineering, and these days I spend most of my time on systems programming (Rust, Kotlin, C++) and full-stack web, with a soft spot for privacy-first, offline-first tools. Recently I spent six months building backend, authentication and security for large-scale public-sector platforms.
+  I started with Android mods and electrical engineering, and these days I spend most of my time on systems programming (Rust, Kotlin, C++) and full-stack web, with a soft spot for privacy-first, offline-first tools.
+
+**I'm currently a software engineering intern**, building full-stack systems for large-scale public-sector platforms, with a focus on backend, authentication and security.
 
 I like taking messy, high-stakes problems and turning them into simple software people can actually rely on, and I enjoy building, breaking, and learning from it all.
 
