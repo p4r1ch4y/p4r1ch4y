@@ -4,19 +4,19 @@
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="60px" alt="Waving Hand">
 </p>
 
-  I'm a CSE student at IIT Guwahati who enjoys building useful things and learning how tech works. 
-  
-  I started with Android mods and EE, and now I spend most of my time working with web tech, systems programming (Rust, C++, SQL), and exploring secure open-source software.
+  I'm a CSE student at IIT Guwahati who likes building useful, dependable things and understanding how they work underneath.
 
-I thrive on exploring new technologies and enjoy building, breaking, and learning from them.
+  I started with Android mods and electrical engineering, and these days I spend most of my time on systems programming (Rust, Kotlin, C++) and full-stack web, with a soft spot for privacy-first, offline-first tools. Recently I spent six months building backend, authentication and security for large-scale public-sector platforms.
 
-As a Developer Relations advocate, I bring experience in technical writing and community management, helping bridge the gap between devs and exciting projects.
+I like taking messy, high-stakes problems and turning them into simple software people can actually rely on, and I enjoy building, breaking, and learning from it all.
+
+I also have a developer-relations background in technical writing and community, helping bridge the gap between developers and good open-source projects.
 
 ---
 
 <h3 align="left">Tech Stack</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,cpp,rust,postgresql,nodejs,react,git,linux" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=rust,kotlin,cpp,typescript,js,react,nodejs,postgresql,docker,git,linux,html" alt="Tech Stack" />
 </p>
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=p4r1ch4y&layout=compact&hide=cmake,shell&langs_count=6&theme=dracula" alt="Top Languages">
@@ -26,48 +26,55 @@ As a Developer Relations advocate, I bring experience in technical writing and c
 
 <h3 align="left">Currently Learning</h3>
 <ul>
-  <li>🔒 Secure software development & Rust Security</li>
-  <li>💻 Building full-stack apps</li>
+  <li>🔒 Secure software development and Rust security</li>
+  <li>📡 On-device sensor fusion and offline-first apps</li>
+  <li>🧩 Systems programming and clean architecture</li>
 </ul>
 
 ---
 
-<h3 align="left">Highligted Projects</h3>
+<h3 align="left">Highlighted Projects</h3>
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left"><a href="https://lifeweeks.vercel.app/">LifeWeeks - Your Life in 4000 Weeks</a></h4>
+      <h4 align="left"><a href="https://p4r1ch4y.github.io/SpendLens/">SpendLens - Offline UPI &amp; Expense Tracker</a></h4>
       <p align="left">
-        Visualizes your life in weeks. Won Masai School x Inter-IIT Anveshan Hackathon.
+        An offline-first Android app that turns UPI and bank notifications into a private, on-device spending ledger. Zero network permission, AES-256 encrypted.
       </p>
       <p align="left">
-        <a href="https://github.com/p4r1ch4y/FunctionForce_LifeInWeeks"><img src="https://img.shields.io/badge/Code-View_on_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+        <a href="https://github.com/p4r1ch4y/upi-analyser"><img src="https://img.shields.io/badge/Code-View_on_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="left"><a href="https://github.com/p4r1ch4y/smart_city_os">Smart City OS - A Modern Smart City Management App</a></h4>
+      <h4 align="left"><a href="https://p4r1ch4y.github.io/SuperFind/">SuperFind - Bluetooth Device Finder</a></h4>
       <p align="left">
-        Tools & platform for smarter connected cities.
+        Find a Bluetooth device by its radio. A Rust particle-filter fusion core powering a Linux CLI and an Android app, showing honest uncertainty instead of a fake pinpoint.
       </p>
       <p align="left">
-        <a href="https://github.com/p4r1ch4y/smart_city_os"><img src="https://img.shields.io/badge/Code-View_on_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
-        <img src="https://img.shields.io/badge/SQL-306998?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
-        <img src="https://img.shields.io/badge/HTML/CSS-1572B6?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS">
+        <a href="https://github.com/p4r1ch4y/superfind"><img src="https://img.shields.io/badge/Code-View_on_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
+        <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
       </p>
     </td>
   </tr>
 </table>
+
+<p align="left">
+  <a href="https://p4r1ch4y.github.io/">More projects on my portfolio &rarr;</a>
+</p>
 
 ---
 
 <h3 align="left">Connect</h3>
 <p align="left">
   <a href="https://linkedin.com/in/iamcsubrata" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/iamcsubrata" target="blank"><img src="https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://twitter.com/iamcsubrata" target="blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://gitlab.com/p4r1ch4y" target="blank"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/></a>
+  <a href="https://peerlist.io/iamcsubrata" target="blank"><img src="https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist"/></a>
   <a href="https://leetcode.com/p4r1ch4y/" target="blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://p4r1ch4y.github.io/portfolio/" target="blank"><img src="https://img.shields.io/badge/Portfolio-4A90E2?style=for-the-badge&logo=internet-explorer&logoColor=white" alt="Portfolio Website"/></a>
+  <a href="https://p4r1ch4y.github.io/" target="blank"><img src="https://img.shields.io/badge/Portfolio-4A90E2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website"/></a>
 </p>
 
 <p align="center">
