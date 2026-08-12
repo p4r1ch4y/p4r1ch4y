@@ -20,9 +20,6 @@ I also have a developer-relations background in technical writing and technical 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,kotlin,cpp,typescript,js,react,nodejs,postgresql,docker,git,linux,html" alt="Tech Stack" />
 </p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=p4r1ch4y&layout=compact&hide=cmake,shell&langs_count=6&theme=dracula" alt="Top Languages">
-</p>
 
 ---
 
