@@ -12,7 +12,7 @@
 
 I like taking messy, high-stakes problems and turning them into simple software people can actually rely on, and I enjoy building, breaking, and learning from it all.
 
-I also have a developer-relations background in technical writing and community, helping bridge the gap between developers and good open-source projects.
+I also have a developer-relations background in technical writing and technical community management, helping bridge the gap between developers and good open-source projects.
 
 ---
 
@@ -80,5 +80,7 @@ I also have a developer-relations background in technical writing and community,
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=p4r1ch4y&show_icons=true&theme=dracula&count_private=true&include_all_commits=true" alt="Subrata's GitHub Stats">
+  <img src="https://komarev.com/ghpvc/?username=p4r1ch4y&style=for-the-badge&color=E0AB4F&label=Profile+Views" alt="Profile views"/>
+  &nbsp;
+  <a href="https://github.com/p4r1ch4y?tab=followers"><img src="https://img.shields.io/github/followers/p4r1ch4y?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub followers"/></a>
 </p>
