@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="236" viewBox="0 0 412 236" role="img" aria-labelledby="t">
+<title id="t">SuperFind. Finds a Bluetooth device by its radio. Shows honest uncertainty, not a fake pinpoint. Rust · Kotlin. 77 stars.</title>
+<style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.b{font-weight:800;letter-spacing:-.03em}.s{font-weight:600}.k{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:.05em}.e{text-anchor:end}</style>
+<rect x="0" y="0" width="412" height="236" rx="28" fill="#f2785c" />
+<text x="24" y="62" font-size="38" fill="#14110d" class="b" >SuperFind</text>
+<path transform="translate(338 48) scale(0.6)" fill="#14110d" d="M0-20 5.9-8.1 19-6.2 9.5 3.1 11.8 16.2 0 10-11.8 16.2-9.5 3.1-19-6.2-5.9-8.1Z"/><text x="388" y="56" font-size="22" fill="#14110d" class="e s" >77</text>
+<text x="26" y="102" font-size="20" fill="#14110d" class="" >Finds a Bluetooth device by its radio.</text><text x="26" y="130" font-size="20" fill="#14110d" class="" >Shows honest uncertainty, not a fake</text><text x="26" y="158" font-size="20" fill="#14110d" class="" >pinpoint.</text>
+<text x="26" y="210" font-size="15" fill="#14110d" class="k" >RUST · KOTLIN</text>
+<text x="388" y="212" font-size="26" fill="#14110d" class="e" >↗</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="442" viewBox="0 0 840 442" role="img" aria-labelledby="t">
+<title id="t">Useful, dependable software. I turn messy, high-stakes problems into simple software people can rely on. Languages: TypeScript · JavaScript · Python · Rust · Kotlin · C++ · C#. Web: React · Next.js · Tailwind CSS · Vite. Backend: Node.js · Express · Prisma · Socket.IO · ASP.NET. Data: PostgreSQL · Redis · MongoDB · Supabase. Security: SSO (SAML / OIDC) · MFA · RBAC · Digital signing. Mobile: Android · Jetpack Compose · SQLCipher. Tooling: Docker · GitHub Actions · GitLab · Linux · Azure.</title>
+<style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.b{font-weight:800;letter-spacing:-.03em}.s{font-weight:600}.k{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:.05em}.e{text-anchor:end}</style>
+<rect x="0" y="0" width="840" height="442" rx="30" fill="#14110d" />
+<text x="32" y="48" font-size="17" fill="#f0b542" class="k" >TOOLKIT</text>
+<text x="30" y="102" font-size="48" fill="#f7f0e3" class="b" >Useful, dependable software</text>
+<text x="32" y="140" font-size="21" fill="#b5aa98" class="" >I turn messy, high-stakes problems into simple software people can rely on.</text>
+<text x="32" y="188" font-size="16" fill="#cdb0f2" class="k" >LANGUAGES</text><text x="180" y="188" font-size="20" fill="#f7f0e3" class="" >TypeScript · JavaScript · Python · Rust · Kotlin · C++ · C#</text>
+<text x="32" y="226" font-size="16" fill="#cdb0f2" class="k" >WEB</text><text x="180" y="226" font-size="20" fill="#f7f0e3" class="" >React · Next.js · Tailwind CSS · Vite</text>
+<text x="32" y="264" font-size="16" fill="#cdb0f2" class="k" >BACKEND</text><text x="180" y="264" font-size="20" fill="#f7f0e3" class="" >Node.js · Express · Prisma · Socket.IO · ASP.NET</text>
+<text x="32" y="302" font-size="16" fill="#cdb0f2" class="k" >DATA</text><text x="180" y="302" font-size="20" fill="#f7f0e3" class="" >PostgreSQL · Redis · MongoDB · Supabase</text>
+<text x="32" y="340" font-size="16" fill="#cdb0f2" class="k" >SECURITY</text><text x="180" y="340" font-size="20" fill="#f7f0e3" class="" >SSO (SAML / OIDC) · MFA · RBAC · Digital signing</text>
+<text x="32" y="378" font-size="16" fill="#cdb0f2" class="k" >MOBILE</text><text x="180" y="378" font-size="20" fill="#f7f0e3" class="" >Android · Jetpack Compose · SQLCipher</text>
+<text x="32" y="416" font-size="16" fill="#cdb0f2" class="k" >TOOLING</text><text x="180" y="416" font-size="20" fill="#f7f0e3" class="" >Docker · GitHub Actions · GitLab · Linux · Azure</text>
+</svg>

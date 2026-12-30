@@ -1,0 +1,89 @@
+{
+  "user": "p4r1ch4y",
+  "name": "Subrata Choudhury",
+  "tagline": "Full-stack web, systems programming, offline-first tools",
+  "headline": "Useful, dependable software",
+  "intro": "I turn messy, high-stakes problems into simple software people can rely on.",
+  "toolkit": [
+    ["Languages", "TypeScript · JavaScript · Python · Rust · Kotlin · C++ · C#"],
+    ["Web", "React · Next.js · Tailwind CSS · Vite"],
+    ["Backend", "Node.js · Express · Prisma · Socket.IO · ASP.NET"],
+    ["Data", "PostgreSQL · Redis · MongoDB · Supabase"],
+    ["Security", "SSO (SAML / OIDC) · MFA · RBAC · Digital signing"],
+    ["Mobile", "Android · Jetpack Compose · SQLCipher"],
+    ["Tooling", "Docker · GitHub Actions · GitLab · Linux · Azure"]
+  ],
+  "experience": {
+    "featured": {
+      "logo": "negd.png",
+      "logoSize": [492, 139],
+      "role": "Software Engineer Intern",
+      "organization": "National e-Governance Division (NeGD), MeitY",
+      "period": "Jan 2026 to Present",
+      "description": "Full-stack systems for large-scale public-sector platforms, with a focus on backend, authentication and security.",
+      "url": "https://negd.gov.in/"
+    },
+    "earlier": [
+      { "role": "Web3 Project Administrator", "organization": "O3 Labs Inc.", "period": "2022 to 2024" },
+      { "role": "Web3 Administrator", "organization": "Theia Studios", "period": "2022" }
+    ]
+  },
+  "education": {
+    "logo": "iitg.png",
+    "logoSize": [400, 404],
+    "degree": "Computer Science Engineering",
+    "organization": "Indian Institute of Technology Guwahati",
+    "detail": "Credit Linked Program",
+    "period": "May 2024 to Dec 2025",
+    "url": "https://www.iitg.ac.in/",
+    "earlier": [
+      {
+        "degree": "Electrical Engineering",
+        "organization": "West Bengal State Technical Council",
+        "period": "2020 to 2023"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "superfind",
+      "repo": "superfind",
+      "name": "SuperFind",
+      "stack": "Rust · Kotlin",
+      "description": "Finds a Bluetooth device by its radio. Shows honest uncertainty, not a fake pinpoint.",
+      "url": "https://github.com/p4r1ch4y/superfind"
+    },
+    {
+      "id": "spendlens",
+      "repo": "upi-analyser",
+      "name": "SpendLens",
+      "stack": "Kotlin · Compose",
+      "description": "Turns UPI alerts into a private, encrypted ledger. Zero network permission.",
+      "url": "https://github.com/p4r1ch4y/upi-analyser"
+    },
+    {
+      "id": "phc-commons",
+      "repo": "phc_hms_platformcommons",
+      "name": "PHC Commons",
+      "stack": "React · Express",
+      "description": "Health centre management: patients, triage, pharmacy. Hackathon winner.",
+      "url": "https://github.com/p4r1ch4y/phc_hms_platformcommons"
+    },
+    {
+      "id": "lifeweeks",
+      "repo": "FunctionForce_LifeInWeeks",
+      "name": "LifeWeeks",
+      "stack": "Next.js · Supabase",
+      "description": "Your life, week by week, beside world history. Inter-IIT Anveshan winner.",
+      "url": "https://github.com/p4r1ch4y/FunctionForce_LifeInWeeks"
+    }
+  ],
+  "links": [
+    ["portfolio", "Portfolio", "https://p4r1ch4y.github.io/"],
+    ["linkedin", "LinkedIn", "https://linkedin.com/in/iamcsubrata"],
+    ["x", "X", "https://twitter.com/iamcsubrata"],
+    ["gitlab", "GitLab", "https://gitlab.com/p4r1ch4y"],
+    ["peerlist", "Peerlist", "https://peerlist.io/iamcsubrata"],
+    ["leetcode", "LeetCode", "https://leetcode.com/p4r1ch4y/"]
+  ]
+}

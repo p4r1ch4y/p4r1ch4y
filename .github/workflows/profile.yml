@@ -1,0 +1,45 @@
+name: Update profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/profile.json
+      - scripts/**
+      - assets/source/**
+      - .github/workflows/profile.yml
+  schedule:
+    - cron: "17 1 * * *" # 06:47 IST, daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh GitHub activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/refresh.mjs
+      - name: Draw cards and README
+        run: node scripts/generate.mjs
+      - name: Commit changes
+        run: |
+          git add README.md assets/profile data/github.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          git push origin HEAD:main
