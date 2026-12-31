@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="960" viewBox="0 0 840 960" role="img" aria-labelledby="t">
-<title id="t">Subrata Choudhury, @p4r1ch4y. Full-stack web, systems programming, offline-first tools. Last 12 months: 311 contributions, 4-day longest streak, best month Dec, best weekday Sun. 83 stars. Languages by repository: TypeScript 31%, JavaScript 21%, HTML 14%, Jupyter Notebook 10%, C++ 7%, Other 17%. As of 2026-12-30.</title>
+<title id="t">Subrata Choudhury, @p4r1ch4y. Full-stack web, systems programming, offline-first tools. Last 12 months: 313 contributions, 4-day longest streak, best month Dec, best weekday Sun. 83 stars. Languages by repository: TypeScript 31%, JavaScript 21%, HTML 14%, Jupyter Notebook 10%, C++ 7%, Other 17%. As of 2026-12-31.</title>
 <style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.b{font-weight:800;letter-spacing:-.03em}.s{font-weight:600}.k{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:.05em}.e{text-anchor:end}</style>
 <defs><clipPath id="a"><rect x="24" y="24" width="128" height="128" rx="30"/></clipPath><clipPath id="l"><rect x="24" y="648" width="792" height="26" rx="10"/></clipPath></defs>
 <rect x="0" y="0" width="840" height="960" rx="30" fill="#14110d" />
@@ -8,7 +8,7 @@
 <text x="178" y="130" font-size="22" fill="#b5aa98" class="" >Full-stack web, systems programming, offline-first tools</text>
 <rect x="24" y="178" width="438" height="226" rx="28" fill="#f0b542" />
 <text x="48" y="218" font-size="17" fill="#14110d" class="k" >CONTRIBUTIONS</text>
-<text x="44" y="312" font-size="96" fill="#14110d" class="b" >311</text>
+<text x="44" y="312" font-size="96" fill="#14110d" class="b" >313</text>
 <rect x="48" y="379" width="25" height="5" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="81" y="373" width="25" height="11" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="114" y="379" width="25" height="5" rx="4" fill="#14110d" opacity=".4"/>
@@ -16,9 +16,9 @@
 <rect x="180" y="379" width="25" height="5" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="213" y="379" width="25" height="5" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="246" y="369" width="25" height="15" rx="4" fill="#14110d" opacity=".4"/>
-<rect x="279" y="360" width="25" height="24" rx="4" fill="#14110d" opacity=".4"/>
+<rect x="279" y="361" width="25" height="23" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="312" y="375" width="25" height="9" rx="4" fill="#14110d" opacity=".4"/>
-<rect x="345" y="374" width="25" height="10" rx="4" fill="#14110d" opacity=".4"/>
+<rect x="345" y="375" width="25" height="9" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="378" y="369" width="25" height="15" rx="4" fill="#14110d" opacity=".4"/>
 <rect x="411" y="334" width="25" height="50" rx="4" fill="#14110d" />
 <rect x="478" y="178" width="338" height="226" rx="28" fill="#f2785c" />
@@ -46,7 +46,7 @@
 <rect x="292" y="726" width="16" height="16" rx="5" fill="#cdb0f2" /><text x="318" y="740" font-size="19" fill="#f7f0e3" class="" >C++ 7%</text>
 <rect x="558" y="726" width="16" height="16" rx="5" fill="#8c8271" /><text x="584" y="740" font-size="19" fill="#f7f0e3" class="" >Other 17%</text>
 <text x="26" y="784" font-size="17" fill="#f7f0e3" class="k" >ACTIVITY</text>
-<text x="814" y="784" font-size="18" fill="#b5aa98" class="e" >64 active days</text>
+<text x="814" y="784" font-size="18" fill="#b5aa98" class="e" >65 active days</text>
 <rect x="24" y="806" width="12" height="12" rx="3" fill="#f0b542" opacity="0.50"/>
 <rect x="24" y="821" width="12" height="12" rx="3" fill="#f0b542" opacity="0.54"/>
 <rect x="24" y="836" width="12" height="12" rx="3" fill="#2a241c" opacity="1"/>
@@ -415,6 +415,7 @@
 <rect x="802.96" y="821" width="12" height="12" rx="3" fill="#f0b542" opacity="0.94"/>
 <rect x="802.96" y="836" width="12" height="12" rx="3" fill="#f0b542" opacity="0.64"/>
 <rect x="802.96" y="851" width="12" height="12" rx="3" fill="#2a241c" opacity="1"/>
+<rect x="802.96" y="866" width="12" height="12" rx="3" fill="#f0b542" opacity="0.54"/>
 <text x="26" y="936" font-size="14" fill="#b5aa98" class="k" >GITHUB / LAST 12 MONTHS</text>
-<text x="814" y="936" font-size="15" fill="#b5aa98" class="e" >2026-12-30</text>
+<text x="814" y="936" font-size="15" fill="#b5aa98" class="e" >2026-12-31</text>
 </svg>
