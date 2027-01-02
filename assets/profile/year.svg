@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="960" viewBox="0 0 840 960" role="img" aria-labelledby="t">
-<title id="t">Subrata Choudhury, @p4r1ch4y. Full-stack web, systems programming, offline-first tools. Last 12 months: 313 contributions, 4-day longest streak, best month Dec, best weekday Sun. 83 stars. Languages by repository: TypeScript 31%, JavaScript 21%, HTML 14%, Jupyter Notebook 10%, C++ 7%, Other 17%. As of 2027-01-01.</title>
+<title id="t">Subrata Choudhury, @p4r1ch4y. Full-stack web, systems programming, offline-first tools. Last 12 months: 313 contributions, 4-day longest streak, best month Dec, best weekday Sun. 83 stars. Languages by repository: TypeScript 31%, JavaScript 21%, HTML 14%, Jupyter Notebook 10%, C++ 7%, Other 17%. As of 2027-01-02.</title>
 <style>text{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.b{font-weight:800;letter-spacing:-.03em}.s{font-weight:600}.k{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:.05em}.e{text-anchor:end}</style>
 <defs><clipPath id="a"><rect x="24" y="24" width="128" height="128" rx="30"/></clipPath><clipPath id="l"><rect x="24" y="648" width="792" height="26" rx="10"/></clipPath></defs>
 <rect x="0" y="0" width="840" height="960" rx="30" fill="#14110d" />
@@ -417,6 +417,7 @@
 <rect x="802.96" y="851" width="12" height="12" rx="3" fill="#2a241c" opacity="1"/>
 <rect x="802.96" y="866" width="12" height="12" rx="3" fill="#f0b542" opacity="0.54"/>
 <rect x="802.96" y="881" width="12" height="12" rx="3" fill="#2a241c" opacity="1"/>
+<rect x="802.96" y="896" width="12" height="12" rx="3" fill="#2a241c" opacity="1"/>
 <text x="26" y="936" font-size="14" fill="#b5aa98" class="k" >GITHUB / LAST 12 MONTHS</text>
-<text x="814" y="936" font-size="15" fill="#b5aa98" class="e" >2027-01-01</text>
+<text x="814" y="936" font-size="15" fill="#b5aa98" class="e" >2027-01-02</text>
 </svg>
